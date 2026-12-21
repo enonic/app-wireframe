@@ -1,6 +1,6 @@
 [versions]
 menu = "5.1.0"
-thymeleaf = "3.0.1"
+thymeleaf = "3.1.0"
 
 [libraries]
 lib-menu      = { module = "com.enonic.lib:lib-menu",      version.ref = "menu" }
