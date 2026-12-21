@@ -1,5 +1,5 @@
 [versions]
-menu = "5.0.1"
+menu = "5.1.0"
 thymeleaf = "3.0.1"
 
 [libraries]
